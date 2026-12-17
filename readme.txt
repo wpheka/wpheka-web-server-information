@@ -2,7 +2,7 @@
 Contributors: akshayaswaroop, wpheka
 Tags: phpinfo, server information, server info, mysql variables, database
 Requires at least: 6.5
-Tested up to: 7.1.4
+Tested up to: 7.2
 Stable tag: 1.9.2
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
